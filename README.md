@@ -103,10 +103,10 @@ AUC de validation (mesurée en local) et AUC du test (Codabench) :
 | Baseline DIN, embeddings d'origine | 0,7626 | non soumis |
 | PCA du contenu seul | 0,7632 | 0,7638 |
 | Tâche 1 : contenu + collaboratif (32/32/64, fenêtre 5) | 0,7806 | 0,7819 |
-| Tâche 2 : DINPlus seul, embeddings d'origine | 0,7739 | non soumis |
+| Tâche 2 : DINPlus seul, embeddings d'origine | 0,7739 | 0.7748 |
 | Tâches 1 et 2 combinées | 0,7859 | 0,7876 |
-| Tâches 1 et 2, fenêtre 10, poids 2 (cf2, 32/32/64) | 0,8053 | non soumis |
-| **Tâches 1 et 2, fenêtre 10, poids 2 (cf4, 16/16/96)** | **0,8071** | **À compléter** |
+| Tâches 1 et 2, fenêtre 10, poids 2 (cf2, 32/32/64) | 0,8053 | 0.8068 |
+| **Tâches 1 et 2, fenêtre 10, poids 2 (cf4, 16/16/96)** | **0,8071** | non soumis |
 
 Les soumissions Codabench de référence sont les numéros 1075565 (0,7819) et 1075575 (0,7638).
 
