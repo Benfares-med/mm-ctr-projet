@@ -1,0 +1,18 @@
+# Projet MM-CTR : dépendances (testé sous Windows, GPU NVIDIA)
+# PyTorch avec CUDA 12.4 : à installer séparément (voir README)
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+
+fuxictr==2.3.10
+
+# Lecture des fichiers parquet
+pyarrow==26.0.1
+pandas==3.0.3
+polars==2.2.0
+numpy==2.4.4
+
+# Embeddings (PCA, SVD, matrices creuses)
+scikit-learn==1.9.0
+scipy==1.17.1
+
+# Téléchargement du dataset
+modelscope==1.40.3

@@ -1,0 +1,27 @@
+# Données : trop lourdes et sous licence, à télécharger séparément (voir README)
+data/
+*.parquet
+
+# Résultats générés par l'entraînement
+checkpoints/
+checkpoints_*/
+submission/
+submission_*/
+*.model
+*.h5
+*.pkl
+*.zip
+
+# Fichier de résultats régénéré à chaque exécution (la copie utile est dans results/)
+DIN_microlens_mmctr_tuner_config_01.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements et fichiers système
+.venv/
+venv/
+.vscode/
+Thumbs.db
