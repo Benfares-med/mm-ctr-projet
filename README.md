@@ -100,7 +100,7 @@ AUC de validation (mesurée en local) et AUC du test (Codabench) :
 
 | Configuration | AUC validation | AUC test (Codabench) |
 |---|---:|---:|
-| Baseline DIN, embeddings d'origine | 0,7626 | non soumis |
+| Baseline DIN, embeddings d'origine | 0,7626 | 0.7638 |
 | PCA du contenu seul | 0,7632 | 0,7638 |
 | Tâche 1 : contenu + collaboratif (32/32/64, fenêtre 5) | 0,7806 | 0,7819 |
 | Tâche 2 : DINPlus seul, embeddings d'origine | 0,7739 | 0.7748 |
