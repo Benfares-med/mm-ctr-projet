@@ -6,7 +6,7 @@ Nom d'utilisateur Codabench : `benfares_meed`.
 
 ## Vidéo explicative du projet
 
-🎥 **Présentation vidéo :** [[Ajouter ici le lien de la vidéo explicative](https://drive.google.com/file/d/18KJ_cidIcsxyyJ7rM3yBFQi47cYr8ltM/view?usp=drive_link)]
+🎥 **Présentation vidéo :** [[Vidéo explicative du Projet](https://drive.google.com/file/d/18KJ_cidIcsxyyJ7rM3yBFQi47cYr8ltM/view?usp=drive_link)]
 
 Cette vidéo présente le problème étudié, l'approche proposée, l'architecture du système, les expériences réalisées et les résultats obtenus.
 
